@@ -1,2 +1,2 @@
-# git-assignments
-practical-tasks
+Welcome to My Git Practice Project!!
+Learning Git basics.
